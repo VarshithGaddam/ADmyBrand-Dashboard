@@ -1,0 +1,29 @@
+/* styles.css */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.5s ease-out;
+}
+
+/* Chart.js overrides to ensure responsive text in dark mode */
+/* This is a temporary measure if Chart.js default dark mode text color is not picked up */
+/* Ensure these match your tailwind.config.js dark mode colors */
+.dark canvas {
+  color: #d1d5db; /* gray-300 */
+}
+
+.dark canvas text {
+  fill: #d1d5db; /* gray-300 */
+}
